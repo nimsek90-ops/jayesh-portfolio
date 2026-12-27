@@ -113,13 +113,13 @@ export default function RootLayout({
           {
             "@type": "Organization",
             name: "ScaleRise MediaTech",
-            url: "https://scalerisemediatech.com",
+            url: "https://scalerise-mediatech.netlify.app",
           },
         ],
         worksFor: {
           "@type": "Organization",
           name: "ScaleRise MediaTech",
-          url: "https://scalerisemediatech.com",
+          url: "https://scalerise-mediatech.netlify.app",
         },
         alumniOf: [
           {
@@ -186,7 +186,7 @@ export default function RootLayout({
         sameAs: [
           "https://www.linkedin.com/in/jayesh-nimse-5578b526b",
           "https://github.com/nimsek90-ops",
-          "https://scalerisemediatech.com",
+          "https://scalerise-mediatech.netlify.app",
           "https://www.instagram.com/jayesh_v_nimse",
         ],
         email: "jayeshnimse3@gmail.com",
@@ -234,9 +234,9 @@ export default function RootLayout({
       },
       {
         "@type": "Organization",
-        "@id": "https://scalerisemediatech.com/#organization",
+        "@id": "https://scalerise-mediatech.netlify.app/#organization",
         name: "ScaleRise MediaTech",
-        url: "https://scalerisemediatech.com",
+        url: "https://scalerise-mediatech.netlify.app",
         founder: { "@id": "https://jayesh-portfolio-vert.vercel.app/#person" },
         description:
           "Forward-thinking digital growth and media technology venture designed to help modern brands scale audience distribution.",
