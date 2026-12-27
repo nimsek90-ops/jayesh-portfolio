@@ -21,7 +21,7 @@
 3. **Business Strategy & Entrepreneurship**: Founder of ScaleRise MediaTech, focused on media technology workflows, algorithmic audience growth, and operational scaling.
 
 ## Verified Live Projects
-- **ScaleRise MediaTech**: Digital growth and media technology infrastructure for modern creators and enterprises. (https://scalerisemediatech.com)
+- **ScaleRise MediaTech**: Digital growth and media technology infrastructure for modern creators and enterprises. (https://scalerise-mediatech.netlify.app)
 - **MedNova Smart Hospital**: AI-driven clinical workflow and patient queue management ecosystem. (https://mednova-jvn-vercel-snowy.vercel.app/ | GitHub: https://github.com/nimsek90-ops/mednova-jvn)
 - **ARISE Intelligence System**: Advanced autonomous AI agent pipelines, tool orchestration, and full-stack software integration.
 - **Autonomous AI Agent Orchestration**: Enterprise agentic workflow pipelines automating multi-step knowledge work.
