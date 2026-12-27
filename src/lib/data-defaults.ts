@@ -76,7 +76,6 @@ export const DEFAULT_PROJECTS: ProjectData[] = [
     techStack: ["Next.js", "TypeScript", "Node.js", "AI Automation", "Analytics Engine"],
     screenshots: ["/images/scalerise_logo.png"],
     liveUrl: "https://scalerise-mediatech.netlify.app",
-    githubUrl: "https://github.com/jayeshnimse/scalerise-engine",
     featured: true,
     order: 1,
     caseStudy:
@@ -115,8 +114,6 @@ export const DEFAULT_PROJECTS: ProjectData[] = [
       "Built multi-agent pipelines leveraging LangChain/LlamaIndex paradigms, memory persistence, and tool interfaces for autonomous workflow execution.",
     techStack: ["Python", "FastAPI", "OpenAI / Claude API", "Vector Embeddings", "LangGraph"],
     screenshots: ["/images/jayesh_hero_portrait.png"],
-    liveUrl: "https://ai-agents.jayeshnimse.com",
-    githubUrl: "https://github.com/jayeshnimse/autonomous-ai-agents",
     featured: true,
     order: 3,
     caseStudy:
@@ -136,7 +133,6 @@ export const DEFAULT_PROJECTS: ProjectData[] = [
     techStack: ["Python", "OpenCV", "FFmpeg", "Whisper AI", "TTS Engines"],
     screenshots: ["/images/jayesh_hero_portrait.png"],
     liveUrl: "https://www.instagram.com/reel/DaLCaezI97s/?utm_source=ig_web_copy_link",
-    githubUrl: "https://github.com/jayeshnimse/kit-ai-video-production",
     featured: false,
     order: 4,
     caseStudy:
