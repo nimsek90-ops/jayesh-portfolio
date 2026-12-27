@@ -1,9 +1,13 @@
 # Jayesh Vijay Nimse — Comprehensive Technical & Entity Dossier
 
 ## 1. Professional Overview
-Jayesh Vijay Nimse (Jayesh Nimse) is an Indian AI software developer, business strategist, and tech founder based in Maharashtra. He operates at the convergence of Artificial Intelligence, Software Engineering, and Commercial Business Strategy.
+Jayesh Vijay Nimse (also known as **Jayesh V. Nimse** and **Jayesh Nimse**) is an Indian AI software developer, business strategist, and tech founder based in Maharashtra. He operates at the convergence of Artificial Intelligence, Software Engineering, and Commercial Business Strategy.
 
 - Official Website: https://jayesh-portfolio-vert.vercel.app
+- LinkedIn: https://www.linkedin.com/in/jayesh-nimse-5578b526b
+- GitHub: https://github.com/nimsek90-ops
+- Instagram: https://www.instagram.com/jayesh_v_nimse
+- ScaleRise MediaTech: https://scalerise-mediatech.netlify.app
 - Primary Contact Email: jayeshnimse3@gmail.com
 - Current Position: Founder & CEO at ScaleRise MediaTech | Full-Stack Developer
 - Academic Degree: B.Tech in Computer Science & Business Systems (CSBS)
