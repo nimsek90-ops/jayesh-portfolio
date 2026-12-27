@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+
+import Script from "next/script";
 import "./globals.css";
 import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
 import SmoothScrollProvider from "@/components/ui/SmoothScrollProvider";
@@ -19,7 +21,7 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://jayesh-portfolio-vert.vercel.app"),
-  title: "Jayesh Nimse Portfolio | Jayesh Vijay Nimse — Founder & CEO at ScaleRise MediaTech",
+  title: "Jayesh Nimse — Founder & CEO, ScaleRise MediaTech",
   description:
     "Official portfolio of Jayesh Nimse (Jayesh Vijay Nimse) — Founder & CEO at ScaleRise MediaTech & Full-Stack Developer. AI systems, MedNova, and ARISE.",
   keywords: [
@@ -46,7 +48,7 @@ export const metadata: Metadata = {
     canonical: "https://jayesh-portfolio-vert.vercel.app",
   },
   openGraph: {
-    title: "Jayesh Nimse Portfolio | Jayesh Vijay Nimse — Founder & CEO at ScaleRise MediaTech",
+    title: "Jayesh Nimse — Founder & CEO, ScaleRise MediaTech",
     description:
       "Official portfolio of Jayesh Nimse (Jayesh Vijay Nimse) — Founder & CEO at ScaleRise MediaTech & Full-Stack Developer. AI systems, MedNova, and ARISE.",
     url: "https://jayesh-portfolio-vert.vercel.app",
@@ -64,7 +66,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jayesh Nimse Portfolio | Jayesh Vijay Nimse — Founder & CEO at ScaleRise MediaTech",
+    title: "Jayesh Nimse — Founder & CEO, ScaleRise MediaTech",
     description:
       "Official portfolio of Jayesh Nimse (Jayesh Vijay Nimse) — Founder & CEO at ScaleRise MediaTech & Full-Stack Developer.",
     images: ["https://jayesh-portfolio-vert.vercel.app/images/jayesh_hero_portrait.png"],
@@ -289,7 +291,7 @@ export default function RootLayout({
       },
     ],
   };
-
+  const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-PZHM8TK4VP";
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -302,6 +304,22 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased bg-[#faf7f4] text-[#0f172a] selection:bg-rose-500/20 selection:text-rose-900 min-h-screen relative`}
       >
+        {gaMeasurementId && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${gaMeasurementId}');
+              `}
+            </Script>
+          </>
+        )}        
         <SmoothScrollProvider>
           <ScrollProgressBar />
           {children}
